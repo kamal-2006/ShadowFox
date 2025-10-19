@@ -1,0 +1,465 @@
+.fanzone-page {
+  min-height: 100vh;
+  padding-bottom: 2rem;
+}
+
+.fanzone-header {
+  background: var(--gradient-primary);
+  padding: 4rem 2rem 3rem;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(236, 28, 36, 0.3);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  font-size: 2rem;
+  color: var(--rcb-red);
+  margin-bottom: 2rem;
+}
+
+/* Social Media Section */
+.social-section {
+  margin: 3rem 0;
+}
+
+.social-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.social-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.social-card.twitter {
+  border-color: #1DA1F2;
+}
+
+.social-card.twitter:hover {
+  background: rgba(29, 161, 242, 0.1);
+  box-shadow: 0 10px 30px rgba(29, 161, 242, 0.3);
+}
+
+.social-card.facebook {
+  border-color: #1877F2;
+}
+
+.social-card.facebook:hover {
+  background: rgba(24, 119, 242, 0.1);
+  box-shadow: 0 10px 30px rgba(24, 119, 242, 0.3);
+}
+
+.social-card.instagram {
+  border-color: #E4405F;
+}
+
+.social-card.instagram:hover {
+  background: rgba(228, 64, 95, 0.1);
+  box-shadow: 0 10px 30px rgba(228, 64, 95, 0.3);
+}
+
+.social-icon {
+  font-size: 3rem;
+}
+
+.social-card.twitter .social-icon {
+  color: #1DA1F2;
+}
+
+.social-card.facebook .social-icon {
+  color: #1877F2;
+}
+
+.social-card.instagram .social-icon {
+  color: #E4405F;
+}
+
+.social-info h3 {
+  color: var(--rcb-white);
+  font-size: 1.3rem;
+  margin-bottom: 0.3rem;
+}
+
+.social-info p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.95rem;
+}
+
+/* Polls Section */
+.polls-section {
+  margin: 4rem 0;
+}
+
+.polls-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+}
+
+.poll-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(236, 28, 36, 0.3);
+  border-radius: 20px;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.poll-card:hover {
+  border-color: var(--rcb-red);
+  box-shadow: 0 10px 30px rgba(236, 28, 36, 0.3);
+}
+
+.poll-question {
+  color: var(--rcb-white);
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+}
+
+.poll-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.poll-option {
+  position: relative;
+}
+
+.option-btn {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(236, 28, 36, 0.3);
+  border-radius: 10px;
+  color: var(--rcb-white);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.option-btn:not(.voted):hover {
+  background: rgba(236, 28, 36, 0.2);
+  border-color: var(--rcb-red);
+  transform: translateX(5px);
+}
+
+.option-btn.selected {
+  background: var(--gradient-primary);
+  border-color: var(--rcb-red);
+}
+
+.option-btn.voted {
+  cursor: default;
+}
+
+.option-percentage {
+  color: var(--rcb-gold);
+  font-weight: bold;
+}
+
+.vote-bar {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  margin-top: 0.5rem;
+  overflow: hidden;
+}
+
+.vote-fill {
+  height: 100%;
+  background: var(--gradient-primary);
+  transition: width 0.5s ease;
+}
+
+.poll-votes {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+
+/* Forum Section */
+.forum-section {
+  margin: 4rem 0;
+}
+
+.forum-posts {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.post-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(236, 28, 36, 0.3);
+  border-radius: 20px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.post-card:hover {
+  border-color: var(--rcb-red);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.post-avatar {
+  width: 50px;
+  height: 50px;
+  background: var(--gradient-primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.post-author {
+  color: var(--rcb-red);
+  font-size: 1.1rem;
+  margin-bottom: 0.2rem;
+}
+
+.post-time {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.85rem;
+}
+
+.post-content {
+  color: var(--rcb-white);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.post-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+  background: rgba(236, 28, 36, 0.2);
+  border-color: var(--rcb-red);
+  color: var(--rcb-white);
+}
+
+.like-btn.liked {
+  background: rgba(236, 28, 36, 0.2);
+  border-color: var(--rcb-red);
+  color: var(--rcb-red);
+}
+
+.new-post-section {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(236, 28, 36, 0.3);
+  border-radius: 20px;
+  padding: 2rem;
+}
+
+.new-post-section h3 {
+  color: var(--rcb-white);
+  margin-bottom: 1rem;
+}
+
+.post-textarea {
+  width: 100%;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(236, 28, 36, 0.3);
+  border-radius: 10px;
+  color: var(--rcb-white);
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+}
+
+.post-textarea:focus {
+  outline: none;
+  border-color: var(--rcb-red);
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.post-textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.post-btn {
+  padding: 12px 30px;
+  background: var(--gradient-primary);
+  color: var(--rcb-white);
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.post-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(236, 28, 36, 0.4);
+}
+
+/* Chant Section */
+.chant-section {
+  margin: 4rem 0;
+}
+
+.chant-card {
+  background: var(--gradient-primary);
+  border-radius: 20px;
+  padding: 3rem;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(236, 28, 36, 0.4);
+}
+
+.chant-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  animation: bounce 2s infinite;
+}
+
+.chant-line {
+  font-size: 1.5rem;
+  color: var(--rcb-white);
+  font-weight: bold;
+  margin: 0.8rem 0;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.chant-line.emphasis {
+  font-size: 2rem;
+  color: var(--rcb-gold);
+  margin-top: 1.5rem;
+}
+
+/* Merchandise Section */
+.merch-section {
+  margin: 4rem 0;
+}
+
+.merch-card {
+  background: rgba(200, 163, 102, 0.1);
+  border: 2px solid var(--rcb-gold);
+  border-radius: 20px;
+  padding: 3rem;
+  text-align: center;
+}
+
+.merch-card h2 {
+  font-size: 2rem;
+  color: var(--rcb-white);
+  margin-bottom: 1rem;
+}
+
+.merch-card p {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 2rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .fanzone-header {
+    padding: 3rem 1rem 2rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .social-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .polls-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .post-actions {
+    justify-content: space-between;
+  }
+
+  .action-btn {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+
+  .chant-line {
+    font-size: 1.2rem;
+  }
+
+  .chant-line.emphasis {
+    font-size: 1.5rem;
+  }
+
+  .merch-card {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .social-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .poll-question {
+    font-size: 1.1rem;
+  }
+
+  .option-btn {
+    padding: 0.8rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .post-header {
+    flex-direction: column;
+    text-align: center;
+  }
+}
